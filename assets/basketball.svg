@@ -1,0 +1,20 @@
+<svg width="1400" height="980" viewBox="0 0 1400 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="980"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eef6ff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="34" stdDeviation="42" flood-color="#0f172a" flood-opacity=".14"/></filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="45"/></filter>
+  </defs>
+  <rect width="1400" height="980" rx="60" fill="url(#bg)"/>
+  <circle cx="1050" cy="280" r="250" fill="#FF8A3D" opacity=".18" filter="url(#blur)"/>
+  <circle cx="250" cy="800" r="210" fill="#3B82F6" opacity=".13" filter="url(#blur)"/>
+  <g transform="translate(190 160)" filter="url(#shadow)">
+    <rect width="1020" height="660" rx="52" fill="white" opacity=".82"/>
+    <path d="M730 110h190v140H730z" stroke="#0f172a" stroke-width="18" opacity=".12"/>
+    <path d="M780 250c28 55 104 55 132 0" stroke="#FF8A3D" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="465" cy="330" r="145" fill="#FF8A3D"/>
+    <path d="M320 330h290M465 185c-55 70-55 220 0 290M465 185c55 70 55 220 0 290M362 236c78 52 128 52 206 0M362 424c78-52 128-52 206 0" stroke="#7C2D12" stroke-width="13" stroke-linecap="round" opacity=".72"/>
+    <path d="M220 560C370 450 555 480 705 560C810 616 895 626 1010 590" stroke="#3B82F6" stroke-width="12" stroke-linecap="round" opacity=".38"/>
+  </g>
+  <text x="220" y="735" font-family="Inter, Arial" font-size="66" font-weight="850" fill="#0f172a">Basketball Mindset</text>
+  <text x="220" y="795" font-family="Inter, Arial" font-size="30" font-weight="500" fill="#475569">Training · Explosivität · Disziplin · Progress</text>
+</svg>

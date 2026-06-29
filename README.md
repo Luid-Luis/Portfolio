@@ -1,27 +1,24 @@
-# Luis Premium Portfolio
+# Luis Premium Portfolio V2
 
-Eine moderne deutsche One-Page Portfolio-Website im Apple/SaaS-Stil.
+Aktualisierte Version mit:
 
-## Enthalten
-- `index.html` – komplette Seite
-- `styles.css` – Premium Design, responsive Layout, Glassmorphism, Animationen
-- `script.js` – Scroll-Reveals, Tilt Cards, Cursor Glow, Counter, Noise Canvas
-- `assets/` – selbst erstellte SVG-Bilder/Platzhalter für Projekte, Basketball und Design
+- echten Live-Previews für:
+  - https://elevate-skills.com/
+  - https://geoleague-horizon.com/
+  - https://trackly-ranking.netlify.app/
+- echten Bildern aus den hochgeladenen PDFs
+- Basketball-Cover aus dem PDF als grosse Hero-/Sport-Visual
+- Design-Galerie mit Starbucks-Designs, Low-Key-Balling, Vinyl-Konzept und Logoarbeit
+- Apple/SaaS-Look, Glassmorphism, Scroll-Reveals, Tilt Cards, Cursor Glow und Counter Animation
 
-## So benutzt du es
-1. Ordner entpacken.
-2. `index.html` im Browser öffnen.
-3. Texte, Links und Bilder ersetzen.
-4. Für Netlify/Vercel einfach den ganzen Ordner hochladen.
+## Hinweis zu Live-Previews
+Die Website-Previews sind als echte iframes eingebunden. Falls ein externer Host das Einbetten blockiert, funktionieren die Buttons „Website öffnen“ trotzdem immer.
 
-## Wo du echte Inhalte ersetzen kannst
-- Projektbilder: `assets/project-elevate.svg`, `assets/project-geoleague.svg`, `assets/project-trackly.svg`
-- Basketballbild: `assets/basketball.svg`
-- Design-Platzhalter: `assets/design-indesign.svg`, `assets/design-photo.svg`, `assets/design-ui.svg`
-- Kontaktlinks ganz unten in `index.html`
+## Dateien
+- `index.html`
+- `styles.css`
+- `script.js`
+- `assets/` mit SVGs und WebP-Bildern aus den PDFs
 
-## Empfohlene nächste Anpassungen
-- echte Fotos und InDesign-Screenshots einsetzen
-- echte Projektlinks einfügen
-- Mail/Instagram/TikTok/GitHub ersetzen
-- eventuell eine zweite Seite mit detaillierten Case Studies bauen
+## Deployment
+Den ganzen Ordner auf Netlify, Vercel oder einen Webserver hochladen.

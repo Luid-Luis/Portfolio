@@ -1,0 +1,25 @@
+{
+  "files": [
+    "README.md",
+    "assets/basketball.svg",
+    "assets/design-indesign.svg",
+    "assets/design-photo.svg",
+    "assets/design-ui.svg",
+    "assets/pdf-flottefjell-logo.webp",
+    "assets/pdf-lowkey-cover.webp",
+    "assets/pdf-schallplatte-court.webp",
+    "assets/pdf-schallplatte-cover.webp",
+    "assets/pdf-schallplatte-quote.webp",
+    "assets/pdf-schallplatte-tracklist.webp",
+    "assets/pdf-schallplatte-vinyl.webp",
+    "assets/pdf-starbucks-insta.webp",
+    "assets/pdf-starbucks-plakat.webp",
+    "assets/project-elevate.svg",
+    "assets/project-geoleague.svg",
+    "assets/project-trackly.svg",
+    "index.html",
+    "manifest.json",
+    "script.js",
+    "styles.css"
+  ]
+}
