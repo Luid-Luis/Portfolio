@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luis — Premium Portfolio</title>
+  <meta name="description" content="Modernes Portfolio von Luis: Webprojekte, Design, Basketball und digitale Skills." />
+  <meta name="theme-color" content="#f8fbff" />
+  <link rel="preload" href="./styles.css" as="style">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="noiseCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-gradient" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <a class="brand magnetic" href="#top" aria-label="Zur Startseite">
+      <span class="brand-mark">L</span>
+      <span>Luis</span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#projekte">Projekte</a>
+      <a href="#basketball">Basketball</a>
+      <a href="#design">Design</a>
+      <a href="#skills">Skills</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <button class="nav-toggle magnetic" data-nav-toggle aria-label="Menü öffnen">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="mobile-nav" data-mobile-nav>
+    <a href="#projekte">Projekte</a>
+    <a href="#basketball">Basketball</a>
+    <a href="#design">Design</a>
+    <a href="#skills">Skills</a>
+    <a href="#kontakt">Kontakt</a>
+  </aside>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Mediamatiker · Builder · Designer · Basketballer</p>
+        <h1 class="hero-title reveal">
+          Ich baue digitale Welten, Designs und Progress.
+        </h1>
+        <p class="hero-text reveal">
+          Portfolio von Luis: moderne Webprojekte, starke visuelle Arbeiten, Basketball-Mindset
+          und ein cleanes Apple/SaaS-Design mit futuristischen Details.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary magnetic" href="#projekte">Projekte ansehen</a>
+          <a class="btn btn-secondary magnetic" href="#design">Design-Galerie</a>
+        </div>
+        <div class="hero-metrics reveal">
+          <div><strong data-count="3">0</strong><span>Webprojekte</span></div>
+          <div><strong data-count="100364">0</strong><span>Challenge Schritte</span></div>
+          <div><strong data-count="4">0</strong><span>Fokusbereiche</span></div>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal" data-parallax-stage>
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="hero-device tilt-card" data-tilt>
+          <div class="device-top">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="device-content">
+            <div class="profile-card">
+              <div class="avatar">L</div>
+              <div>
+                <h2>Luis</h2>
+                <p>Digital Creator aus der Region Luzern</p>
+              </div>
+            </div>
+            <div class="dashboard-grid">
+              <div class="dash-card large">
+                <span>Aktueller Fokus</span>
+                <strong>Web · Design · Basketball</strong>
+              </div>
+              <div class="dash-card">
+                <span>Style</span>
+                <strong>Clean SaaS</strong>
+              </div>
+              <div class="dash-card">
+                <span>Mindset</span>
+                <strong>Better daily</strong>
+              </div>
+              <div class="dash-graph">
+                <i style="height: 44%"></i>
+                <i style="height: 74%"></i>
+                <i style="height: 58%"></i>
+                <i style="height: 92%"></i>
+                <i style="height: 68%"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-pill pill-one">UI Motion</div>
+        <div class="floating-pill pill-two">Basketball Energy</div>
+        <div class="floating-pill pill-three">Premium Details</div>
+      </div>
+    </section>
+
+    <section class="intro section-shell reveal">
+      <div class="section-kicker">Über mich</div>
+      <div class="intro-grid">
+        <h2>Ich verbinde Kreativität, Technik und Sport zu einem klaren Profil.</h2>
+        <p>
+          Ich bin Luis, Mediamatiker in Ausbildung und arbeite gerne an digitalen Projekten,
+          die nicht nur funktionieren, sondern auch hochwertig aussehen. Meine Schwerpunkte:
+          moderne Websites, UI-Ideen, Social-Media-Content, Layouts und Basketball.
+        </p>
+      </div>
+    </section>
+
+    <section id="projekte" class="section-shell projects">
+      <div class="section-head reveal">
+        <p class="section-kicker">Websites</p>
+        <h2>Ausgewählte Projekte</h2>
+        <p>Nur die wichtigsten Webseiten — clean präsentiert wie ein echtes Premium-Case-Study-Portfolio.</p>
+      </div>
+
+      <div class="project-stack">
+        <article class="project-card reveal tilt-card" data-tilt>
+          <div class="project-media">
+            <img src="./assets/project-elevate.svg" alt="Elevate Skills Projekt Vorschau">
+          </div>
+          <div class="project-info">
+            <span class="tag">Skill Tracker</span>
+            <h3>Elevate Skills</h3>
+            <p>Eine Plattform für Skills, Quests, Fortschritt und Motivation — aufgebaut wie ein modernes Lern-Dashboard mit Game-Feeling.</p>
+            <ul>
+              <li>Skill-Fortschritt & Level-Logik</li>
+              <li>Cleanes Dashboard-Konzept</li>
+              <li>Premium SaaS Look</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reverse reveal tilt-card" data-tilt>
+          <div class="project-media">
+            <img src="./assets/project-geoleague.svg" alt="GeoLeague Projekt Vorschau">
+          </div>
+          <div class="project-info">
+            <span class="tag">Geo Game</span>
+            <h3>GeoLeague</h3>
+            <p>Ein kompetitives Geografie-Projekt mit Training, Ranked-Ideen, Karten, Leaderboards und einem modernen Game-Interface.</p>
+            <ul>
+              <li>Geografie als Spielsystem</li>
+              <li>Ranked / Training / Progress</li>
+              <li>Futuristischer UI-Stil</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt-card" data-tilt>
+          <div class="project-media">
+            <img src="./assets/project-trackly.svg" alt="Trackly Projekt Vorschau">
+          </div>
+          <div class="project-info">
+            <span class="tag">Ranking Tool</span>
+            <h3>Trackly</h3>
+            <p>Ein Ranking- und Tracking-Projekt für Fortschritt, Statistiken und klare Vergleichbarkeit — reduziert, schnell und übersichtlich.</p>
+            <ul>
+              <li>Stats & Ranglisten</li>
+              <li>Sport- und Progress-Fokus</li>
+              <li>Moderne Karten-Komponenten</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="basketball" class="section-shell basketball-section">
+      <div class="sport-card reveal">
+        <div class="sport-copy">
+          <p class="section-kicker">Basketball</p>
+          <h2>Disziplin, Explosivität und konstante Verbesserung.</h2>
+          <p>
+            Basketball ist ein grosser Teil von meinem Alltag. Training, Games, Athletik und Progress
+            passen genau zu meiner Art zu arbeiten: jeden Tag ein bisschen besser werden.
+          </p>
+          <div class="sport-points">
+            <span>Training</span>
+            <span>Speed</span>
+            <span>Explosivität</span>
+            <span>Teamplay</span>
+          </div>
+        </div>
+        <div class="sport-image tilt-card" data-tilt>
+          <img src="./assets/basketball.svg" alt="Basketball Portfolio Visual">
+        </div>
+      </div>
+    </section>
+
+    <section id="design" class="section-shell gallery-section">
+      <div class="section-head reveal">
+        <p class="section-kicker">Design & Medien</p>
+        <h2>Platzhalter für echte Arbeiten</h2>
+        <p>Hier kannst du später InDesign-Projekte, Magazinseiten, Fotos, Social-Media-Creatives und Schul-/Arbeitsprojekte einsetzen.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item reveal tilt-card" data-tilt>
+          <img src="./assets/design-indesign.svg" alt="InDesign Platzhalter">
+          <figcaption><strong>InDesign Projekte</strong><span>Magazine · Layouts · Editorial</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal tilt-card" data-tilt>
+          <img src="./assets/design-photo.svg" alt="Foto und Content Platzhalter">
+          <figcaption><strong>Foto & Social Media</strong><span>Reels · Color Grading · Kampagnen</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal tilt-card" data-tilt>
+          <img src="./assets/design-ui.svg" alt="UI Platzhalter">
+          <figcaption><strong>UI Experimente</strong><span>Dashboards · Cards · Interactions</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="skills" class="section-shell skills-section">
+      <div class="section-head reveal">
+        <p class="section-kicker">Skills</p>
+        <h2>Was ich einbringe</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal"><span>01</span><h3>Web & UI</h3><p>Landingpages, Dashboards, responsive Layouts, Animationen und moderne Interfaces.</p></div>
+        <div class="skill-card reveal"><span>02</span><h3>Design</h3><p>InDesign, Layout, Branding, Social Creatives, Bildideen und visuelle Systeme.</p></div>
+        <div class="skill-card reveal"><span>03</span><h3>Content</h3><p>Reels, Hooks, Storyboards, TikTok/Instagram-Formate und schnelle Premium-Visuals.</p></div>
+        <div class="skill-card reveal"><span>04</span><h3>Sport-Mindset</h3><p>Basketball, Disziplin, Training, Teamplay und klare Fortschrittsorientierung.</p></div>
+      </div>
+    </section>
+
+    <section class="section-shell timeline-section">
+      <div class="section-head reveal">
+        <p class="section-kicker">Journey</p>
+        <h2>Mein Weg</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><span>2025</span><p>Start Mediamatiker-Ausbildung und Aufbau eigener digitaler Projekte.</p></div>
+        <div class="timeline-item reveal"><span>2026</span><p>Fokus auf Webprojekte, Markt-/Content-Arbeiten, Design, Social Media und Basketball.</p></div>
+        <div class="timeline-item reveal"><span>Next</span><p>Mehr echte Case Studies, bessere Designs, stärkere Projekte und ein Portfolio, das professionell wirkt.</p></div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section-shell contact-section reveal">
+      <div class="contact-card">
+        <p class="section-kicker">Kontakt</p>
+        <h2>Bereit für den nächsten Schritt.</h2>
+        <p>Hier kannst du später Mail, Instagram, TikTok, GitHub oder Projektlinks einsetzen.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary magnetic" href="mailto:deine-mail@beispiel.ch">Mail einsetzen</a>
+          <a class="btn btn-secondary magnetic" href="#" aria-label="Projektlinks Platzhalter">Links folgen</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <p>© <span data-year></span> Luis. Built with focus, design and basketball energy.</p>
+    <a href="#top">Nach oben ↑</a>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
