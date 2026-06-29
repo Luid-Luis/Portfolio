@@ -1184,3 +1184,147 @@ body.nav-open .mobile-nav {
     height: 310px;
   }
 }
+
+
+/* --- V3 FIX: saubere Desktop-Website-Previews statt gequetschter Mobile-Iframes --- */
+.project-card {
+  align-items: stretch;
+}
+
+.project-media.live-preview {
+  min-height: 500px;
+  padding: 22px;
+  display: flex;
+}
+
+.browser-shell {
+  width: 100%;
+  min-height: 456px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 34px;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.98), rgba(248,250,252,.96));
+}
+
+.browser-bar {
+  flex: 0 0 54px;
+  height: 54px;
+  position: relative;
+  z-index: 2;
+}
+
+.iframe-viewport {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 390px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(59,130,246,.08), transparent 34%),
+    #ffffff;
+  isolation: isolate;
+}
+
+.iframe-viewport::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow:
+    inset 0 0 0 1px rgba(15,23,42,.04),
+    inset 0 -38px 65px rgba(248,250,252,.78);
+  z-index: 2;
+}
+
+.iframe-viewport > iframe.preview-frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px !important;
+  height: 920px !important;
+  max-width: none !important;
+  max-height: none !important;
+  border: 0;
+  display: block;
+  transform: scale(var(--preview-scale, .34)) !important;
+  transform-origin: top left !important;
+  pointer-events: none;
+  background: white;
+  color-scheme: light;
+}
+
+.project-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-info ul {
+  margin-bottom: 0;
+}
+
+.project-actions {
+  margin-top: 32px;
+}
+
+.mini-link {
+  width: fit-content;
+  min-height: 46px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, .92);
+  color: #fff;
+  box-shadow: 0 16px 34px rgba(15,23,42,.16);
+  font-weight: 850;
+}
+
+.mini-link::after {
+  content: "↗";
+  margin-left: 8px;
+  font-size: .9em;
+}
+
+@media (max-width: 980px) {
+  .project-media.live-preview {
+    min-height: 430px;
+  }
+
+  .browser-shell {
+    min-height: 390px;
+  }
+
+  .iframe-viewport {
+    min-height: 330px;
+  }
+}
+
+@media (max-width: 640px) {
+  .project-media.live-preview {
+    min-height: 340px;
+    padding: 12px;
+  }
+
+  .browser-shell {
+    min-height: 316px;
+    border-radius: 24px;
+  }
+
+  .browser-bar {
+    height: 46px;
+    flex-basis: 46px;
+  }
+
+  .iframe-viewport {
+    min-height: 270px;
+  }
+
+  .iframe-viewport > iframe.preview-frame {
+    width: 1366px !important;
+    height: 860px !important;
+  }
+}

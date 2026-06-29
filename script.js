@@ -158,3 +158,30 @@ if (stage && matchMedia("(pointer: fine)").matches) {
     });
   }, { passive: true });
 }
+
+
+// V3: Fit each live iframe as a desktop viewport inside the card.
+// This prevents mobile layouts, scrollbars and cracked/cropped previews.
+function fitWebsitePreviews() {
+  document.querySelectorAll("[data-iframe-viewport]").forEach((viewport) => {
+    const iframe = viewport.querySelector("iframe.preview-frame");
+    if (!iframe) return;
+
+    const vw = viewport.clientWidth;
+    const vh = viewport.clientHeight;
+    const frameW = window.innerWidth <= 640 ? 1366 : 1440;
+    const frameH = window.innerWidth <= 640 ? 860 : 920;
+
+    // cover the available preview area without showing blank space
+    const scale = Math.max(vw / frameW, vh / frameH);
+    viewport.style.setProperty("--preview-scale", scale.toFixed(4));
+  });
+}
+
+window.addEventListener("load", fitWebsitePreviews);
+window.addEventListener("resize", () => requestAnimationFrame(fitWebsitePreviews));
+
+if ("ResizeObserver" in window) {
+  const previewObserver = new ResizeObserver(() => fitWebsitePreviews());
+  document.querySelectorAll("[data-iframe-viewport]").forEach((el) => previewObserver.observe(el));
+}

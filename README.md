@@ -22,3 +22,11 @@ Die Website-Previews sind als echte iframes eingebunden. Falls ein externer Host
 
 ## Deployment
 Den ganzen Ordner auf Netlify, Vercel oder einen Webserver hochladen.
+
+
+## V3 Fix
+Die Website-Previews wurden verbessert:
+- Iframes werden jetzt als grosse Desktop-Viewports gerendert.
+- JavaScript skaliert die Website sauber in den Preview-Container.
+- Keine gequetschten Mobile-Ansichten und deutlich weniger Scrollbar-/Crop-Probleme.
+- Buttons zum Öffnen der echten Websites bleiben vorhanden.
